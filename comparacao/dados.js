@@ -1,0 +1,1 @@
+const dados=[{antes:"imagens/antes1.jpg",depois:"imagens/depois1.jpg",descricao:"Descrição da edição."}];
